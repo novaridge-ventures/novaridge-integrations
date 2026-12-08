@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book a demo | Novaridge Connect</title>
+  <meta name="description" content="Book a Novaridge Connect demo or a free 30-minute sync health check. Email Ahvashen Reddy at novaridgeventures@gmail.com. Sandton, South Africa." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="contact.html" />
+  <meta property="og:title" content="Book a Novaridge Connect demo" />
+  <meta property="og:description" content="A 30-minute look at one sync, or a short demo. No backend form. The button opens your email." />
+  <meta property="og:image" content="og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="og.jpg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0f2744"/><path d="M6 20 L16 8 L26 20 L21 20 L16 14 L11 20 Z" fill="#0f766e"/></svg>
+        <span>Novaridge Connect<small>Novaridge Ventures · Sandton</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav">
+        <a href="index.html">Product</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html" aria-current="page">Book a demo</a>
+        <a class="btn" href="mailto:novaridgeventures@gmail.com?subject=30-minute%20sync%20health%20check">Free health check</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section>
+      <div class="wrap contact-grid">
+        <div class="contact-card">
+          <h2>Tell us the two systems.</h2>
+          <p>This form does not send anything to a server. It opens an email to <a href="mailto:novaridgeventures@gmail.com">novaridgeventures@gmail.com</a> with what you typed. If you would rather write it yourself, use the button on the right.</p>
+          <form id="demo-form">
+            <label>Your name <input name="name" required autocomplete="name" /></label>
+            <label>Company <input name="company" required autocomplete="organization" /></label>
+            <label>The two systems <input name="systems" required placeholder="Sage Business Cloud and our warehouse system" /></label>
+            <label>What you want
+              <select name="interest">
+                <option value="health-check">30-minute sync health check</option>
+                <option value="demo">A short demo</option>
+                <option value="quote">A written quote</option>
+                <option value="self-hosted">Self-hosted licence</option>
+              </select>
+            </label>
+            <label>Anything we should know <textarea name="note" rows="4" placeholder="Which records are typed twice, and how often."></textarea></label>
+            <div class="form-actions">
+              <button class="btn" type="submit">Open email</button>
+            </div>
+          </form>
+        </div>
+        <aside class="contact-card">
+          <p class="kicker">Direct</p>
+          <h3>Ahvashen Reddy</h3>
+          <p>Novaridge Ventures<br />Sandton, South Africa</p>
+          <p><a href="mailto:novaridgeventures@gmail.com">novaridgeventures@gmail.com</a></p>
+          <p><a class="btn" href="mailto:novaridgeventures@gmail.com?subject=Novaridge%20Connect%20demo&body=Company%3A%0ASystems%3A%0AWhat%20is%20being%20typed%20twice%3A%0A">Email without the form</a></p>
+          <p class="fine" style="color: var(--muted);">The health check is 30 minutes and free. A demo uses a sandbox, not your live company, until you ask for implementation.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>© 2026 Novaridge Ventures. All rights reserved.</div>
+      <div><a href="index.html">Product</a> · <a href="pricing.html">Pricing</a></div>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>
