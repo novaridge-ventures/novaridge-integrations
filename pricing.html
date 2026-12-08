@@ -4,15 +4,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Pricing | Novaridge Connect</title>
-  <meta name="description" content="Novaridge Connect pricing in rand, VAT exclusive. A free 30-minute health check, implementation from R16 500, hosted sync from R1 250 per connector a month, or a self-hosted annual licence from R15 000." />
+  <meta name="description" content="Novaridge Connect pricing in rand, VAT exclusive. Implementation from R16 500, hosted sync from R1 250 per connector a month, or a self-hosted annual licence from R15 000." />
   <meta name="robots" content="index,follow" />
-  <link rel="canonical" href="pricing.html" />
+  <link rel="canonical" href="https://novaridge-ventures.github.io/novaridge-integrations/pricing.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Novaridge Connect pricing" />
   <meta property="og:description" content="From prices in ZAR, excluding VAT. Implementation once, then a monthly connector fee or a self-hosted licence." />
-  <meta property="og:image" content="og.jpg" />
+  <meta property="og:image" content="https://novaridge-ventures.github.io/novaridge-integrations/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="og.jpg" />
+  <meta name="twitter:image" content="https://novaridge-ventures.github.io/novaridge-integrations/og.jpg" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -22,14 +22,14 @@
     <div class="wrap">
       <a class="brand" href="index.html">
         <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0f2744"/><path d="M6 20 L16 8 L26 20 L21 20 L16 14 L11 20 Z" fill="#0f766e"/></svg>
-        <span>Novaridge Connect<small>Novaridge Ventures · Sandton</small></span>
+        <span>Novaridge Connect<small>Novaridge Ventures</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav">
         <a href="index.html">Product</a>
         <a href="pricing.html" aria-current="page">Pricing</a>
-        <a href="contact.html">Book a demo</a>
-        <a class="btn" href="contact.html">Free health check</a>
+        <a href="contact.html">How buying works</a>
+        <a class="btn" href="#packages">Buy now</a>
       </nav>
     </div>
   </header>
@@ -39,22 +39,34 @@
       <div class="wrap">
         <p class="eyebrow" style="color: var(--teal-dark);">Rand, excluding VAT</p>
         <h2>From prices, not a surprise at month-end.</h2>
-        <p class="section-intro">A standard job is one accounting package, one company, one direction, and the four records people retype: customers, items, invoices and payments. “From” means that shape. Two-way sync, a pilot connector, or a system we still have to build is quoted higher, in writing, before any work starts.</p>
-        <div class="price-grid">
+        <p class="section-intro">A standard job is one accounting package, one company, one direction, and the four records people retype: customers, items, invoices and payments. “From” means that shape. Two-way sync, a pilot connector, or a system we still have to build is the higher implementation price.</p>
+        <div class="price-grid" id="packages">
           <article class="price">
-            <p class="kicker">Start here</p>
-            <h3>Sync health check</h3>
-            <p class="amount"><span class="figure">R0</span> <span>30 minutes</span></p>
+            <p class="kicker">Once-off</p>
+            <h3>Implementation, one connector one-way</h3>
+            <p class="amount"><span class="figure">R16&nbsp;500</span> <span>from / once</span></p>
             <ul>
-              <li>One flow, talked through with you</li>
-              <li>We say if an available connector fits</li>
-              <li>No build and no card</li>
+              <li>One available connector (Sage South Africa, Xero or QuickBooks)</li>
+              <li>One company, one direction</li>
+              <li>Customers, items, invoices and payments</li>
+              <li>Sandbox first, then go-live</li>
             </ul>
-            <a class="btn" href="mailto:novaridgeventures@gmail.com?subject=30-minute%20sync%20health%20check">Book the health check</a>
+            <a class="btn" id="buy-implementation" href="#" data-pending="true">Buy now</a>
+          </article>
+          <article class="price">
+            <p class="kicker">Once-off</p>
+            <h3>Two-way sync / pilot system</h3>
+            <p class="amount"><span class="figure">R28&nbsp;000</span> <span>from / once</span></p>
+            <ul>
+              <li>Two-way sync</li>
+              <li>A second system that is not one of the three available connectors</li>
+              <li>Or a pilot connector (Business Central, Odoo, international Sage)</li>
+            </ul>
+            <a class="btn" id="buy-twoway" href="#" data-pending="true">Buy now</a>
           </article>
           <article class="price featured">
             <p class="kicker">Most SMEs</p>
-            <h3>Hosted connector</h3>
+            <h3>Hosted subscription</h3>
             <p class="amount"><span class="figure">R1&nbsp;250</span> <span>from / connector / month</span></p>
             <ul>
               <li>Implementation from R16&nbsp;500 once, excl. VAT</li>
@@ -62,7 +74,7 @@
               <li>Failures, audit log and email support on that sync</li>
               <li>Your accounting subscription is not included</li>
             </ul>
-            <a class="btn" href="contact.html">Ask for a quote</a>
+            <a class="btn" id="buy-hosted" href="#" data-pending="true">Buy now</a>
           </article>
           <article class="price">
             <p class="kicker">Your server</p>
@@ -74,7 +86,7 @@
               <li>Updates for the licence year</li>
               <li>Proprietary licence, not open source</li>
             </ul>
-            <a class="btn secondary" href="contact.html">Talk about self-hosting</a>
+            <a class="btn" id="buy-selfhosted" href="#" data-pending="true">Buy now</a>
           </article>
         </div>
       </div>
@@ -87,12 +99,12 @@
           <ul class="clean">
             <li><strong>From R16&nbsp;500.</strong> One available connector (Sage South Africa, Xero or QuickBooks), one company, one direction, customers, items, invoices and payments. Sandbox first, then go-live.</li>
             <li><strong>From R28&nbsp;000.</strong> Two-way sync, a second system that is not one of those three, or a pilot connector (Business Central, Odoo, international Sage).</li>
-            <li><strong>Quoted, not guessed.</strong> Sage 200, Pastel, Acumatica and SAP Business One are not for sale until the adapter exists.</li>
+            <li><strong>Not for sale yet.</strong> Sage 200, Pastel, Acumatica and SAP Business One are not for sale until the adapter exists.</li>
           </ul>
         </div>
         <div class="note">
           <strong>A connector is one package on one set of books.</strong>
-          <p>A second company, or a second package, is another connector fee. Accounting firms with several clients can ask for a volume conversation. There is no unpublished discount hiding on this page.</p>
+          <p>A second company, or a second package, is another connector fee. There is no unpublished discount hiding on this page.</p>
           <p>Cancel a hosted connector with 30 days’ notice. The implementation fee is for the work already done.</p>
         </div>
       </div>
@@ -103,17 +115,27 @@
         <h2>What the monthly fee is, and is not</h2>
         <div class="security">
           <article><h3>Included</h3><p>The hosted sync for that connector, retries, the dead-letter queue, the audit log, and email support when a run fails or a vendor token needs a reconnect.</p></article>
-          <article><h3>Not included</h3><p>Sage, Xero, QuickBooks, Microsoft or Odoo subscriptions. Data cleanup. A new entity or a new direction after go-live. Those are a small extra quote, not a silent invoice.</p></article>
+          <article><h3>Not included</h3><p>Sage, Xero, QuickBooks, Microsoft or Odoo subscriptions. Data cleanup. A new entity or a new direction after go-live. Those are a small extra charge, not a silent invoice.</p></article>
         </div>
-        <p class="section-intro" style="margin-top: 24px;">The reasoning and the public prices we compared are written up for the owner in the repository, not as a claim that another firm’s price is yours.</p>
+      </div>
+    </section>
+
+    <section class="band" id="how-it-works">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <div class="steps three">
+          <article class="card"><div class="num">01</div><h3>Choose and pay</h3><p>Choose a package and pay online.</p></article>
+          <article class="card"><div class="num">02</div><h3>Share your systems</h3><p>After payment you get a form to share your system details.</p></article>
+          <article class="card"><div class="num">03</div><h3>Get access</h3><p>We configure the connector and send access.</p></article>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <div>© 2026 Novaridge Ventures. All rights reserved. Prices exclude VAT.<br /><a href="mailto:novaridgeventures@gmail.com">novaridgeventures@gmail.com</a></div>
-      <div><a href="index.html">Product</a> · <a href="contact.html">Contact</a></div>
+      <div>© 2026 Novaridge Ventures. All rights reserved. Prices exclude VAT.</div>
+      <div><a href="index.html">Product</a> · <a href="contact.html">How buying works</a></div>
     </div>
   </footer>
   <script src="site.js"></script>

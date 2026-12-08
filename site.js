@@ -8,30 +8,20 @@
     });
   }
 
-  var form = document.querySelector("#demo-form");
-  if (!form) return;
-  form.addEventListener("submit", function (event) {
+  // Buy buttons: while the checkout link is not set (href="#"), show a short note.
+  document.addEventListener("click", function (event) {
+    var button = event.target.closest("a[data-pending]");
+    if (!button) return;
+    var href = button.getAttribute("href");
+    if (href && href !== "#") return; // real checkout link: follow it
     event.preventDefault();
-    var data = new FormData(form);
-    var name = String(data.get("name") || "").trim();
-    var company = String(data.get("company") || "").trim();
-    var systems = String(data.get("systems") || "").trim();
-    var interest = String(data.get("interest") || "").trim();
-    var note = String(data.get("note") || "").trim();
-    var subject = interest === "health-check"
-      ? "30-minute sync health check"
-      : "Book a Novaridge Connect demo";
-    var body = [
-      "Name: " + name,
-      "Company: " + company,
-      "Systems: " + systems,
-      "Interest: " + interest,
-      "",
-      note
-    ].join("\n");
-    window.location.href = "mailto:novaridgeventures@gmail.com?subject="
-      + encodeURIComponent(subject)
-      + "&body="
-      + encodeURIComponent(body);
+    var note = button.parentNode.querySelector(".checkout-note");
+    if (!note) {
+      note = document.createElement("p");
+      note.className = "checkout-note";
+      note.setAttribute("role", "status");
+      button.insertAdjacentElement("afterend", note);
+    }
+    note.textContent = "Checkout opening soon";
   });
 })();

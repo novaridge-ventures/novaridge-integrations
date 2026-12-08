@@ -105,6 +105,7 @@ h2 { font-size: clamp(28px, 3vw, 36px); letter-spacing: -0.03em; margin: 0 0 12p
 
 .steps, .systems, .prices, .security, .faq { display: grid; gap: 16px; }
 .steps { grid-template-columns: repeat(4, 1fr); }
+.steps.three { grid-template-columns: repeat(3, 1fr); }
 .systems { grid-template-columns: repeat(3, 1fr); }
 .card {
   background: var(--card);
@@ -162,7 +163,7 @@ details p { color: var(--muted); margin: 8px 0 4px; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .site-footer a { color: var(--muted); }
 
-.price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
+.price-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; align-items: stretch; }
 .price { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 10px; box-shadow: var(--shadow); }
 .price.featured { border-color: var(--teal); outline: 2px solid var(--teal); }
 .price .amount { font-size: 34px; letter-spacing: -0.03em; margin: 0; color: var(--navy); }
@@ -187,6 +188,16 @@ input, textarea, select {
   background: white;
 }
 .form-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+
+.price .btn { align-self: flex-start; }
+.checkout-note {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--teal-dark);
+}
+#packages { scroll-margin-top: 88px; }
+
 
 @media (max-width: 900px) {
   .hero .wrap, .split, .steps, .systems, .security, .price-grid, .contact-grid { grid-template-columns: 1fr; }
