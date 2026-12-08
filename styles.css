@@ -190,12 +190,8 @@ input, textarea, select {
 .form-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
 
 .price .btn { align-self: flex-start; }
-.checkout-note {
-  margin: 0;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--teal-dark);
-}
+.usd { margin: 0; font-size: 15px; font-weight: 600; color: var(--muted); }
+.checkout-line { margin: 20px 0 0; font-size: 15px; color: var(--muted); }
 #packages { scroll-margin-top: 88px; }
 
 
